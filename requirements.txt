@@ -1,0 +1,12 @@
+# Test edilen ortam: Python 3.12, ultralytics 8.4.50, torch 2.6.0
+# best.pt, ultralytics 8.4.50 ile kaydedildi; daha eski surumler modeli acamayabilir.
+ultralytics>=8.4.50,<9
+torch>=2.6.0
+torchvision>=0.21.0
+opencv-python>=4.9.0
+numpy>=1.26.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.18
+customtkinter>=5.2.0
+Pillow>=10.3.0

@@ -1,0 +1,49 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ── Node / Frontend ──
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# ── Veri seti (boyutu nedeniyle repoya girmez, kaynagi README'de) ──
+pcb-detection/
+dataset/
+train/
+valid/
+test/
+train_sliced/
+valid_sliced/
+*.zip
+*.rar
+
+# ── Egitim ciktilari ──
+runs/
+debug/
+*.log
+
+# ── Model agirliklari ──
+# best.pt (5,96 MB) bilerek dahil edildi, proje onsuz calismaz.
+last.pt
+epoch*.pt
+yolov8*.pt
+yolo26*.pt
+
+# ── Yerel belgeler ve tahmin ciktilari ──
+*.docx
+*.pdf
+tahmin_sonuclari/
+
+# ── IDE / OS ──
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
